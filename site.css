@@ -160,3 +160,4 @@ footer.foot{padding:46px 0 44px;font-size:16px;line-height:1.6}.cols img{margin-
 /* Contact Us: no footer, so the fade fills the screen */
 .solo{min-height:100vh;display:flex;flex-direction:column}.solo main{flex:1;display:flex}.solo .hero{flex:1;min-width:0}.solo h1,.solo .lead,.solo .form>h2{text-align:center}.solo .hero .lead{margin-left:auto;margin-right:auto}
 .solo .form>.btn{display:flex;width:max-content;margin-left:auto;margin-right:auto}.solo #sent{text-align:center}
+.solo .form .note{text-align:center;text-wrap:balance}.solo .form .note a{color:var(--ink);font-weight:600}
