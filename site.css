@@ -140,5 +140,6 @@ footer.foot{padding:46px 0 44px;font-size:16px;line-height:1.6}.cols img{margin-
 /* Header: tabs grouped in the middle, login on the right */
 @media(min-width:1241px){.head nav a:not(.btn)+a:not(.btn){margin-left:76px}.head nav a:first-child,.head nav .btn{margin-left:auto}}
 /* Contact page */
-.hero.reach h1{margin-bottom:12px}.hero.reach .lead{margin-bottom:44px;max-width:none}.reach .cards{grid-template-columns:repeat(3,minmax(0,1fr));list-style:none;padding:0;margin:0}.reach .cards h2{font-size:24px;margin-bottom:8px}.reach .cards p{font-size:18px}.reach .cards a{color:var(--ink);font-weight:600;overflow-wrap:anywhere}.hero.slim.reach .wrap{padding-bottom:88px}
-@media(max-width:980px){.reach .cards{grid-template-columns:minmax(0,1fr)}}
+.reach .wrap{align-items:start!important}.reach .form{padding:36px}.reach .form h2{font-size:28px;margin-bottom:22px}.reach .note{margin:14px 0 20px}.reach textarea{resize:vertical;min-height:130px}
+.contacts{list-style:none;margin:0;padding:0;display:grid;gap:16px}.contacts li{display:flex;align-items:center;gap:20px;font-size:18px;color:var(--text);line-height:1.5;background:#fff;border:1px solid var(--line);border-radius:22px;padding:18px 24px;box-shadow:0 24px 36px -30px #d07a1c80}.contacts img{width:68px;flex:none}.contacts h2{font-size:21px;margin-bottom:3px}.contacts a{color:var(--ink);font-weight:600;overflow-wrap:anywhere}
+@media(max-width:600px){.reach .form{padding:28px 22px}.contacts img{width:54px}.contacts li{padding:16px;gap:14px;font-size:17px}}
