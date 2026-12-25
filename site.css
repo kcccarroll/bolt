@@ -105,3 +105,4 @@ h1,h2{letter-spacing:-.022em;word-spacing:.05em}h3{letter-spacing:-.012em}.title
 /* Platform heading: one line on desktop, key words underlined */
 .mark{background:linear-gradient(#ffb95e,#f6921e) 0 94%/100% .14em no-repeat;-webkit-box-decoration-break:clone;box-decoration-break:clone;padding-bottom:.08em}
 .title.one{max-width:none}@media(min-width:800px){.title.one h2{white-space:nowrap;font-size:clamp(28px,3.6vw,46px)}}
+address{font-style:normal;line-height:1.6}address a:first-of-type{margin-top:8px}address a{padding:3px 0!important}
