@@ -45,7 +45,7 @@ footer.foot{background:var(--soft);border-top:1px solid var(--line);padding:56px
 
 /* Header stays in reach */
 .head{position:sticky;top:0;z-index:5;background:#fff}html{scroll-padding-top:100px}.head .logo{width:190px}.head nav{gap:clamp(14px,2.2vw,34px)}.head nav .btn{min-height:46px;padding:11px 20px}.head nav .btn+.btn{margin-left:-8px}
-@media(max-width:1140px){.menu{display:block}.head .wrap{flex-wrap:wrap;gap:0 16px;min-height:72px}.head nav{display:none;width:100%;flex-direction:column;align-items:stretch;gap:4px;padding-bottom:18px}.head nav .btn+.btn{margin:6px 0 0}.menu[aria-expanded=true]+nav{display:flex}}
+@media(max-width:1240px){.menu{display:block}.head .wrap{flex-wrap:wrap;gap:0 16px;min-height:72px}.head nav{display:none;width:100%;flex-direction:column;align-items:stretch;gap:4px;padding-bottom:18px}.head nav .btn+.btn{margin:6px 0 0}.menu[aria-expanded=true]+nav{display:flex}}
 @media(max-width:600px){.head .logo{width:165px}}
 /* Portal cards */
 .bento{grid-template-columns:repeat(3,minmax(0,1fr))}.bento h3{font-size:24px}.bento .full{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:48px;align-items:center}.bento .full h3{font-size:30px}.bento .full .v{padding:26px 30px}
@@ -60,8 +60,8 @@ summary{list-style:none;display:flex;justify-content:space-between;gap:20px}summ
 @media(max-width:560px){.track li{font-size:13px;letter-spacing:-.02em}.stage .tile{right:-8px;top:-24px;width:64px}}
 /* Top menu: equal gaps from the logo through the last button */
 .head nav a{white-space:nowrap;line-height:1.2}.head nav .btn{min-height:48px;padding:11px 22px}
-@media(min-width:1141px){.head .wrap{gap:0}.head nav{display:contents}.head nav .btn+.btn{margin-left:0}.head .wrap>a,.head .logo{flex:none}}
-@media(max-width:1140px){.head .wrap{padding:12px 0}.head nav{padding:12px 0 6px}}
+@media(min-width:1241px){.head .wrap{gap:0}.head nav{display:contents}.head nav .btn+.btn{margin-left:0}.head .wrap>a,.head .logo{flex:none}}
+@media(max-width:1240px){.head .wrap{padding:12px 0}.head nav{padding:12px 0 6px}}
 /* Programs and example messages */
 .progs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}.progs li{background:#fff;border:1px solid var(--line);border-radius:22px;padding:26px 24px}.progs h3{font-size:20px;margin-bottom:6px}.progs p{font-size:16px;line-height:1.5}
 .msgs li{padding:22px 26px}.msgs .ch{box-shadow:none;min-height:0;background:none;padding:0;margin-bottom:8px}.msgs .ch svg{color:#e87f14;width:24px;height:24px}.msgs p{color:var(--ink);font-size:18px!important}.aiband .note{font-size:14px!important;text-align:right;margin-top:14px}
@@ -86,3 +86,6 @@ h1,h2{letter-spacing:-.022em;word-spacing:.05em}h3{letter-spacing:-.012em}.title
 .hero h1{font-size:clamp(36px,3.75vw,54px);line-height:1.18;margin-bottom:26px}
 .key{display:block}.key>span{background:linear-gradient(#ffb95e,#f6921e) 0 92%/100% .16em no-repeat;-webkit-box-decoration-break:clone;box-decoration-break:clone;padding-bottom:.04em}
 @media(min-width:981px){.hero h1:has(.key){text-wrap:wrap}}
+/* Header spans the full screen */
+@media(min-width:1241px){.head .wrap{width:min(2200px,100% - clamp(56px,19vw - 220px,160px))}}
+@media(min-width:1700px){.head .wrap{min-height:96px}.head .logo{width:230px}.head nav a:not(.btn){font-size:18px}.head nav .btn{font-size:17px;padding:12px 28px;min-height:52px}}
