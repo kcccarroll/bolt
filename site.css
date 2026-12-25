@@ -172,3 +172,4 @@ footer.foot{padding:46px 0 44px;font-size:16px;line-height:1.6}.cols img{margin-
 @media(max-width:600px){.faq .wrap{padding:44px 0 52px}.qs{padding:8px 22px;border-radius:22px}}
 .people{display:block;width:min(100%,380px);height:auto;margin:0 auto 18px;filter:drop-shadow(0 12px 12px #b0682333)}.solo .hero h1{font-size:clamp(28px,3.35vw,48px);margin-bottom:28px}.solo .form>.btn{margin-top:22px}
 @media(max-width:600px){.people{width:300px}}
+.solo .faq h1{font-size:clamp(40px,4.1vw,59px);margin-bottom:22px}.solo .faq .lead{margin-bottom:34px}
