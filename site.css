@@ -248,3 +248,7 @@ footer.foot{padding:46px 0 44px;font-size:16px;line-height:1.6}.cols img{margin-
 @media(max-width:980px){.feat{margin-top:30px;padding-right:20px}}
 @media(max-width:600px){.feat{padding:14px 0 0}.fc{padding:18px 16px 20px;border-radius:22px}.fc h2{font-size:18px}.fc>img{width:64px;top:-28px}.f1{width:97%}.f1>img{right:-8px}.f2{width:92%}.f2>img{left:-24px;bottom:-24px}.f2 p{font-size:15px;max-width:94%}.fdeal{font-size:14px}.fdeal strong{font-size:16px}.f1 ol li{font-size:12px}}
 @media(max-width:600px){.fc.f2>img{top:auto;bottom:-24px;left:-14px}.f2 .us{margin-left:32px}}@media(max-width:360px){.hero .btn{padding-left:16px;padding-right:16px;white-space:nowrap}}
+.feat .fc h2{text-align:center;padding:0}.feat .f2 p{width:auto;max-width:none;margin:0 20px}.feat .f2 .us{margin-top:10px}
+.feat ol li:nth-child(1){--c:#2577cf}.feat ol li:nth-child(2){--c:#ea5a4c}.feat ol li:nth-child(3){--c:#f0821a}.feat ol li:nth-child(4){--c:#149150}.f1 ol li::before,.f1 ol li.ok::before{border-color:var(--c)}.f1 ol li.ok::before{background-color:var(--c)}.f1 ol li:nth-child(2)::after{background:linear-gradient(90deg,#2577cf,#ea5a4c)!important}.f1 ol li:nth-child(3)::after{background:linear-gradient(90deg,#ea5a4c,#f0821a)!important}
+@media(max-width:600px){.feat .f2 p{margin:0 24px}.feat .f2 p.us{margin-top:10px}}
+@media(max-width:360px){.feat .fc h2{font-size:16px}.fc.f1>img{width:52px;top:-30px;right:-12px}}
