@@ -231,3 +231,5 @@ footer.foot{padding:46px 0 44px;font-size:16px;line-height:1.6}.cols img{margin-
 @media(max-width:600px){.perks,.path{grid-template-columns:minmax(0,1fr);row-gap:70px}.funds{gap:12px}.funds li{padding:18px 10px 20px}.funds img{width:62px}.funds h3{font-size:17px}.funds p{font-size:15px}.ppgrid .ticks{font-size:18px}.pp h2{white-space:normal}.pipe{padding:18px 16px 20px}.pipe li{gap:11px;font-size:14px}.pipe strong{font-size:16px}.pipe b{width:38px;height:38px}.pipe .tag{font-size:13px;padding:4px 10px}.ppgrid .host .tile{width:58px;top:-28px}.ppgrid .host .tile.b{bottom:-26px}}
 .ppgrid .pipe{padding-bottom:44px}@media(min-width:981px) and (max-width:1330px){.ppgrid{gap:44px}.ppgrid .host .tile{right:-12px}.ppgrid .host .tile.b{left:-20px}}
 @media(max-width:600px){#programs h2{white-space:normal}.ppgrid .pipe{padding-bottom:34px}.ppgrid .host .tile.b{bottom:-34px}}
+@media(min-width:901px){.fb .grid3{grid-template-columns:repeat(6,minmax(0,1fr))}.fb label{grid-column:span 2}.fb label:nth-child(n+4){grid-column:span 3}}
+@media(min-width:601px) and (max-width:900px){.fb label:last-child{grid-column:span 2}}
