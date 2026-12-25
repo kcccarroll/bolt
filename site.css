@@ -187,3 +187,4 @@ footer.foot{padding:46px 0 44px;font-size:16px;line-height:1.6}.cols img{margin-
 @media(max-width:560px){.host{padding-bottom:70px}.app{height:300px}.app .body{padding:16px}.skel i{height:44px}.embed{width:230px;right:50%;transform:translateX(50%);top:150px;padding:16px 18px}.embed strong{font-size:28px}.host .tile{width:62px;top:-8px}.host .tile.b{left:-6px;width:60px;bottom:30px}.hub ul{grid-template-columns:1fr;gap:12px}.hub li{flex-direction:row;text-align:left}.builds{margin-top:30px;gap:16px}.builds li{padding:26px 22px}.talk{padding:34px 22px}}
 .host .tile.b{top:auto}.enth{text-align:center;font-size:clamp(30px,3.6vw,48px)!important;line-height:1.15;margin:0}
 @media(max-width:600px){.enth,.enth .mark{white-space:normal!important}}
+.embed small{font-size:14px;font-weight:600;color:var(--ink)}.embed small i{width:16px;height:16px;border-radius:5px;background:#2577cf}
