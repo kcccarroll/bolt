@@ -86,8 +86,8 @@ h1,h2{letter-spacing:-.022em;word-spacing:.05em}h3{letter-spacing:-.012em}.title
 .hero h1{font-size:clamp(36px,3.75vw,54px);line-height:1.18;margin-bottom:26px}
 .key{display:block}.key>span{background:linear-gradient(#ffb95e,#f6921e) 0 92%/100% .16em no-repeat;-webkit-box-decoration-break:clone;box-decoration-break:clone;padding-bottom:.04em}
 @media(min-width:981px){.hero h1:has(.key){text-wrap:wrap}}
-/* Header spans the full screen */
-@media(min-width:1241px){.head .wrap{width:min(2200px,100% - clamp(56px,19vw - 220px,160px))}}
+/* Header lines up with the page content */
+@media(min-width:1241px){.head .wrap{width:min(1240px,100% - 40px)}}
 @media(min-width:1700px){.head .wrap{min-height:96px}.head .logo{width:230px}.head nav a:not(.btn){font-size:18px}.head nav .btn{font-size:17px;padding:12px 28px;min-height:52px}}
 /* Accent colors: orange leads; green = done or funded, blue = communication, coral = people */
 :root{--gn:#149150;--gn1:#e3f6ea;--bl:#2577cf;--bl1:#e6f1fc;--co:#e2574a;--co1:#ffebe7;--ye:#f7ae1c;--ye1:#fff3d2}
