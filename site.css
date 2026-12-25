@@ -188,3 +188,7 @@ footer.foot{padding:46px 0 44px;font-size:16px;line-height:1.6}.cols img{margin-
 .host .tile.b{top:auto}.enth{text-align:center;font-size:clamp(30px,3.6vw,48px)!important;line-height:1.15;margin:0}
 @media(max-width:600px){.enth,.enth .mark{white-space:normal!important}}
 .embed small{font-size:14px;font-weight:600;color:var(--ink)}.embed small i{width:16px;height:16px;border-radius:5px;background:#2577cf}
+/* Partner application */
+.join .two{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px}.join h2{font-size:clamp(26px,3.35vw,46px);margin-bottom:20px}.join .two>div:first-child{text-align:center}.join .two>div:first-child p{max-width:30em;margin-inline:auto;text-wrap:balance}.join .ticks{width:fit-content;margin:28px auto 0;text-align:left;font-size:18px}.join .form>.btn{display:flex;width:max-content;margin-inline:auto}.join #sent{text-align:center}
+@media(max-width:900px){.join .two{grid-template-columns:minmax(0,1fr);gap:40px}.join h2{font-size:clamp(24px,7vw,42px)}}
+@media(max-width:360px){.join .form>.btn{width:100%;padding-inline:12px}}
