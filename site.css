@@ -119,7 +119,10 @@ footer.foot{padding:56px 0}.cols{display:grid;grid-template-columns:repeat(3,min
 .ln{display:inline-block}.pair h3{margin-bottom:24px}
 @media(max-width:600px){.title.one .ln{display:block}.pair h3{font-size:25px}}
 @media(min-width:601px){.pair>div{display:flex;flex-direction:column}.pair .ticks{flex:1;display:flex;flex-direction:column;justify-content:space-between;gap:14px}.pair .ticks li{margin:0}}
-/* More color: orange box checks and sample deal card */
-.live{border-top:0;position:relative;overflow:hidden;background:linear-gradient(160deg,#e6f1fc 0,#fff 34%)}.live::before{content:"";position:absolute;inset:0 0 auto;height:7px;background:linear-gradient(90deg,var(--bl) 0 25%,var(--gn) 0 50%,var(--btn) 0 75%,var(--co) 0)}
-.live .who{align-items:center}.biz{display:flex;align-items:center;gap:12px}.biz::before{content:"M";width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:var(--bl);color:#fff;font:700 19px/1 var(--h)}
-.live .notes li{border:0;border-left:4px solid var(--bl);background:var(--bl1);border-radius:12px;padding:14px 18px}.live .notes li+li{border-left-color:var(--gn);background:var(--gn1)}
+/* Transparency section: light background, colored icons */
+.clear{padding:96px 0;background:radial-gradient(circle at 88% 20%,#cfe5fb,#cfe5fb00 50%),#eaf4fd}.clear .two{align-items:center}.clear .two>div:first-child p{font-size:18px}
+.deal{position:relative}.deal>.tile{position:absolute;right:-30px;top:-44px;width:84px}.deal>.tile.b{right:auto;left:-34px;top:auto;bottom:-26px;width:72px}
+.live{border-top:0;box-shadow:0 34px 60px -34px #2b5d8f99}.live .who{align-items:center}.biz{display:flex;align-items:center;gap:12px}.biz::before{content:"M";width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:var(--bl);color:#fff;font:700 19px/1 var(--h)}
+.live .notes li{display:flex;align-items:center;gap:16px;border:0;background:var(--gn1);border-radius:14px;padding:12px 18px 12px 14px}.live .notes li+li{background:var(--bl1)}.live .notes img{width:46px;flex:none}
+@media(max-width:1340px){.deal>.tile{right:-12px}.deal>.tile.b{left:-14px}}
+@media(max-width:700px){.clear{padding:60px 0}.deal>.tile{width:58px;right:-8px;top:-34px}.deal>.tile.b{display:none}.live .notes img{width:40px}.clear .two{gap:56px}}
