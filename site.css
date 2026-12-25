@@ -233,3 +233,4 @@ footer.foot{padding:46px 0 44px;font-size:16px;line-height:1.6}.cols img{margin-
 @media(max-width:600px){#programs h2{white-space:normal}.ppgrid .pipe{padding-bottom:34px}.ppgrid .host .tile.b{bottom:-34px}}
 @media(min-width:901px){.fb .grid3{grid-template-columns:repeat(6,minmax(0,1fr))}.fb label{grid-column:span 2}.fb label:nth-child(n+4){grid-column:span 3}}
 @media(min-width:601px) and (max-width:900px){.fb label:last-child{grid-column:span 2}}
+.clear.pp h2{white-space:normal;text-wrap:balance}
