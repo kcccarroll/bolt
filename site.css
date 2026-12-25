@@ -256,3 +256,4 @@ footer.foot{padding:46px 0 44px;font-size:16px;line-height:1.6}.cols img{margin-
 .clear.onwhite{background:#fff}
 .applypage legend{padding-top:30px;margin-top:0}.applypage fieldset{margin-bottom:28px}.apphead{padding-bottom:34px}
 @media(max-width:600px){.apphead{padding-bottom:28px}.applypage legend{padding-top:24px}}
+.applypage .form .btn{background:#fff;color:var(--o);border:2px solid var(--o);font-size:19px;font-weight:700;padding:18px 34px}.applypage .form .btn:hover{background:#fff1e0}@media(max-width:600px){.applypage .form .btn{font-size:17px;padding:16px 20px}}
