@@ -79,7 +79,7 @@ summary{list-style:none;display:flex;justify-content:space-between;gap:20px}summ
 .office .wrap{display:block}.office h1{font-size:clamp(38px,4.6vw,60px)}
 @media(max-width:800px){.three{grid-template-columns:minmax(0,1fr);gap:32px}.three li{display:grid;grid-template-columns:56px 1fr;gap:0 18px}.three img{width:56px;grid-row:1/4;margin:0}.three a{justify-self:start;margin-top:6px}}
 /* Tablet in the opening section */
-.stage{max-width:590px}.tablet{background:linear-gradient(145deg,#3a3738,#151314);border-radius:30px;padding:17px;box-shadow:inset 0 0 0 2px #575253,0 44px 70px -34px #7a4a12d0,0 4px 12px #0000001f;position:relative}.tablet::before{content:"";position:absolute;left:50%;top:6px;width:6px;height:6px;margin-left:-3px;border-radius:50%;background:#5b5657}.tablet img{border-radius:14px;width:100%;height:auto}.stage .tile{right:-14px;top:-20px}.stage .tile.b{left:-26px;bottom:26px}.stage>.note{text-align:center;margin-top:18px}
+.stage{max-width:590px}.tablet{background:linear-gradient(145deg,#3a3738,#151314);border-radius:30px;padding:17px;box-shadow:inset 0 0 0 2px #575253,0 44px 70px -34px #7a4a12d0,0 4px 12px #0000001f;position:relative}.tablet::before{content:"";position:absolute;left:50%;top:6px;width:6px;height:6px;margin-left:-3px;border-radius:50%;background:#5b5657}.tablet img{border-radius:14px;width:100%;height:auto}.stage .tile{right:-14px;top:-20px}.stage .tile.b{left:-26px;bottom:-20px}.stage>.note{text-align:center;margin-top:18px}
 @media(max-width:560px){.tablet{border-radius:20px;padding:10px}.tablet::before{top:3px;width:4px;height:4px}.tablet img{border-radius:10px}.stage .tile{top:-16px;right:-6px;width:58px}}
 /* Headings: more air so words and lines read separately */
 h1,h2{letter-spacing:-.022em;word-spacing:.05em}h3{letter-spacing:-.012em}.title h2,.two h2,.cta h2{line-height:1.16}
@@ -154,3 +154,4 @@ footer.foot{padding:46px 0 44px;font-size:16px;line-height:1.6}.cols img{margin-
 .pair>div+div::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 200' preserveAspectRatio='none'%3E%3Cg fill='%23ffffff'%3E%3Cpath fill-opacity='.12' d='M0 95C90 45 170 45 270 85S470 125 600 20V200H0z'/%3E%3Cpath fill-opacity='.12' d='M0 130C110 165 210 90 330 118S510 165 600 80V200H0z'/%3E%3Cpath fill-opacity='.13' d='M0 175C120 130 230 190 360 158S520 150 600 140V200H0z'/%3E%3C/g%3E%3C/svg%3E")}
 .pair>div+div::after{background-image:radial-gradient(circle,#ffffffa6 1.6px,#ffffff00 2.1px)}
 .pop::after{inset:11px 0 0;border-radius:0 0 36px 36px}
+.btn.clearbtn{background:transparent;padding:13px 30px}.btn.clearbtn:hover{background:#f6921e1f}
