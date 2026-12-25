@@ -146,3 +146,11 @@ footer.foot{padding:46px 0 44px;font-size:16px;line-height:1.6}.cols img{margin-
 @media(max-width:1100px){.popart{width:400px;margin:-66px -14px -62px 0}.cta.pop{padding:32px 40px 24px}}
 @media(max-width:980px){.cta.pop{flex-direction:column;align-items:flex-start;gap:20px}.cta.pop{padding:40px 40px 24px}.pop h2{font-size:min(4.8vw,38px)}.popart{align-self:center;width:min(100%,360px);margin:0 0 -64px}.wrap:has(>.pop){padding-bottom:16px}}
 @media(max-width:600px){.cta.pop{padding:38px 24px 24px}.pop h2{font-size:30px;white-space:normal}}
+/* Box texture: dots and soft waves */
+.pair>div,.cta.pop{position:relative;isolation:isolate}
+.pair>div::before,.pair>div::after,.pop::before,.pop::after{content:"";position:absolute;inset:0;border-radius:inherit;z-index:-1;pointer-events:none}
+.pair>div::before,.pop::before{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 200' preserveAspectRatio='none'%3E%3Cg fill='%23149150'%3E%3Cpath fill-opacity='.07' d='M0 95C90 45 170 45 270 85S470 125 600 20V200H0z'/%3E%3Cpath fill-opacity='.08' d='M0 130C110 165 210 90 330 118S510 165 600 80V200H0z'/%3E%3Cpath fill-opacity='.09' d='M0 175C120 130 230 190 360 158S520 150 600 140V200H0z'/%3E%3C/g%3E%3C/svg%3E") bottom/100% min(52%,190px) no-repeat}
+.pair>div::after,.pop::after{background:radial-gradient(circle,#14915059 1.6px,#14915000 2.1px) 0 0/18px 18px;-webkit-mask:radial-gradient(circle at 100% 0,#000,#0000 36%),radial-gradient(circle at 0 100%,#000,#0000 30%);mask:radial-gradient(circle at 100% 0,#000,#0000 36%),radial-gradient(circle at 0 100%,#000,#0000 30%)}
+.pair>div+div::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 200' preserveAspectRatio='none'%3E%3Cg fill='%23ffffff'%3E%3Cpath fill-opacity='.12' d='M0 95C90 45 170 45 270 85S470 125 600 20V200H0z'/%3E%3Cpath fill-opacity='.12' d='M0 130C110 165 210 90 330 118S510 165 600 80V200H0z'/%3E%3Cpath fill-opacity='.13' d='M0 175C120 130 230 190 360 158S520 150 600 140V200H0z'/%3E%3C/g%3E%3C/svg%3E")}
+.pair>div+div::after{background-image:radial-gradient(circle,#ffffffa6 1.6px,#ffffff00 2.1px)}
+.pop::after{inset:11px 0 0;border-radius:0 0 36px 36px}
