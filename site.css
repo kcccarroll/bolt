@@ -126,6 +126,6 @@ footer.foot{padding:56px 0}.cols{display:grid;grid-template-columns:repeat(3,min
 .live .notes li{display:flex;align-items:center;gap:16px;border:0;background:var(--gn1);border-radius:14px;padding:12px 18px 12px 14px}.live .notes li+li{background:var(--bl1)}.live .notes img{width:46px;flex:none}
 @media(max-width:1340px){.deal>.tile{right:-12px}.deal>.tile.b{left:-14px}}
 @media(max-width:700px){.clear{padding:60px 0}.deal>.tile{width:58px;right:-8px;top:-34px}.deal>.tile.b{display:none}.live .notes img{width:40px}.clear .two{gap:56px}}
-/* Compact footer: no extra gaps between lines */
-footer.foot{padding:30px 0 28px;font-size:16px;line-height:1.55}.cols img{margin-bottom:4px}.cols h2{margin:4px 0 2px;line-height:1.4}.cols a{padding:0}.cols address{line-height:1.55}
+/* Footer spacing */
+footer.foot{padding:46px 0 44px;font-size:16px;line-height:1.6}.cols img{margin-bottom:10px}.cols h2{margin:4px 0 7px;line-height:1.4}.cols a{padding:2px 0}.cols address{line-height:1.7}
 @media(max-width:700px){.cols{gap:18px 36px}.cols a{padding:3px 0}}
