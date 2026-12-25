@@ -264,3 +264,4 @@ footer.foot{padding:46px 0 44px;font-size:16px;line-height:1.6}.cols img{margin-
 @media(max-width:600px){.login.soft form{padding:64px 22px 30px}.login.soft h1{font-size:32px}.login.soft .btn{font-size:17px}}
 .login .back{position:absolute;left:32px;top:26px;display:flex;align-items:center;gap:8px;min-height:44px;font-weight:600;font-size:16px;color:var(--ink);text-decoration:none}.login .back:hover{text-decoration:underline}.login.soft form{padding-top:84px}@media(max-width:600px){.login .back{left:18px;top:14px}.login.soft form{padding-top:66px}}
 .login.soft form{padding:52px 44px 48px}@media(max-width:600px){.login.soft form{padding:38px 22px 34px}}
+.login.soft label{text-align:center;font-weight:500;color:var(--ink);margin-bottom:20px}.login.soft input{margin-top:8px;width:100%}.login.soft .btn{margin-top:6px}.login.soft .note{margin:20px 0 0}
