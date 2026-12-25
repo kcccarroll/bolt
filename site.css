@@ -216,3 +216,4 @@ footer.foot{padding:46px 0 44px;font-size:16px;line-height:1.6}.cols img{margin-
 /* Footer rows and columns line up: same first-row height, same line height, same column widths */
 .cols>div,.cols>div:first-child,.cols>div+div{width:190px;text-align:center}.cols img{display:block;width:190px;height:40px;object-fit:contain;margin:0 auto 10px}.cols h2{height:40px;margin:0 0 10px;display:flex;align-items:center;justify-content:center;line-height:1}.cols a,.cols address{padding:0;line-height:34px}.cols address a{display:block}
 @media(max-width:700px){.cols>div,.cols>div:first-child,.cols>div+div{width:min(190px,100%)}.cols>div:first-child{width:190px}}
+@media(min-width:701px){.cols{grid-template-columns:repeat(3,190px);justify-content:center;gap:clamp(24px,7vw,100px)}}
