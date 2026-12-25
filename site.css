@@ -102,3 +102,6 @@ h1,h2{letter-spacing:-.022em;word-spacing:.05em}h3{letter-spacing:-.012em}.title
 .aiband{background:radial-gradient(circle at 92% 0,#d5e9fc,#d5e9fc00 55%),#eef6fd}.msgs li{box-shadow:0 24px 40px -28px #2b5d8f90}.msgs .ch svg{color:var(--bl);background:var(--bl1);width:38px;height:38px;padding:8px;border-radius:11px}.msgs li:nth-child(2) .ch svg{color:var(--co);background:var(--co1)}.msgs li:nth-child(3) .ch svg{color:var(--gn);background:var(--gn1)}
 /* Two audience boxes: centered titles, list centered beneath as a block */
 .pair h3{text-align:center}.pair .ticks{width:fit-content;margin-inline:auto}.pair .ticks li:last-child{margin-bottom:0}
+/* Platform heading: one line on desktop, key words underlined */
+.mark{background:linear-gradient(#ffb95e,#f6921e) 0 94%/100% .14em no-repeat;-webkit-box-decoration-break:clone;box-decoration-break:clone;padding-bottom:.08em}
+.title.one{max-width:none}@media(min-width:800px){.title.one h2{white-space:nowrap;font-size:clamp(28px,3.6vw,46px)}}
