@@ -253,3 +253,4 @@ footer.foot{padding:46px 0 44px;font-size:16px;line-height:1.6}.cols img{margin-
 @media(max-width:600px){.feat .f2 p{margin:0 24px}.feat .f2 p.us{margin-top:10px}}
 @media(max-width:360px){.feat .fc h2{font-size:16px}.fc.f1>img{width:52px;top:-30px;right:-12px}}
 .hero .btn.line{background:#fff;color:var(--ink);border:2px solid var(--o);font-size:19px;padding:18px 34px;white-space:nowrap}.hero .btn.line:hover{background:#fff1e0}@media(max-width:600px){.hero .btn.line{font-size:clamp(14px,4.3vw,17px);padding:15px 16px;gap:6px}}
+.clear.onwhite{background:#fff}
