@@ -188,3 +188,11 @@ footer.foot{padding:46px 0 44px;font-size:16px;line-height:1.6}.cols img{margin-
 .host .tile.b{top:auto}.enth{text-align:center;font-size:clamp(30px,3.6vw,48px)!important;line-height:1.15;margin:0}
 @media(max-width:600px){.enth,.enth .mark{white-space:normal!important}}
 .embed small{font-size:14px;font-weight:600;color:var(--ink)}.embed small i{width:16px;height:16px;border-radius:5px;background:#2577cf}
+/* Partner application page */
+.solo .applypage .wrap{display:block;padding:56px 0 64px}.applypage .form{max-width:1120px;margin:0 auto;padding:0 46px 44px;box-shadow:0 44px 70px -40px #b0682390}.apphead{margin:0 -46px 34px;padding:38px 46px 32px;border-bottom:1px solid var(--line);text-align:center}.solo .applypage h1{font-size:clamp(30px,4vw,54px);margin:0}
+.applypage fieldset{border:0;margin:0 0 30px;padding:0;min-width:0}.applypage legend{display:flex;align-items:center;gap:12px;font:700 21px/1.3 var(--h);color:var(--ink);padding:0;margin-bottom:16px}.applypage legend img{width:44px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 22px;align-items:end}.pairf{display:grid;grid-template-columns:2fr 3fr;gap:12px}.wide2{grid-column:span 2}
+.linkbox{display:flex;align-items:center;margin-top:6px;border:1px solid #bfa794;border-radius:12px;background:#fff;padding-left:14px}.linkbox b{font-size:16px;color:var(--ink)}.linkbox input:not([type=checkbox]){margin:0;border:0;padding-left:1px;min-height:46px;background:none;min-width:0;flex:1;outline:0}.linkbox:focus-within{outline:3px solid #f6921e99;outline-offset:2px}
+.applypage .tick{border-top:1px solid var(--line);padding-top:26px}
+@media(max-width:900px){.grid3{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.solo .applypage .wrap{padding:28px 0 44px}.applypage .form{padding:0 20px 30px}.apphead{margin:0 -20px 26px;padding:28px 12px 24px}.grid3{grid-template-columns:minmax(0,1fr)}.wide2{grid-column:auto}.solo .applypage h1{font-size:30px}}
