@@ -160,7 +160,6 @@ footer.foot{padding:46px 0 44px;font-size:16px;line-height:1.6}.cols img{margin-
 /* Contact Us: no footer, so the fade fills the screen */
 .solo{min-height:100vh;display:flex;flex-direction:column}.solo main{flex:1;display:flex}.solo .hero{flex:1;min-width:0}.solo h1,.solo .lead,.solo .form>h2{text-align:center}.solo .hero .lead{margin-left:auto;margin-right:auto}
 .solo .form>.btn{display:flex;width:max-content;margin-left:auto;margin-right:auto}.solo #sent{text-align:center}
-.solo .form .note{text-align:center;text-wrap:balance}.solo .form .note a{color:var(--ink);font-weight:600}
 /* Icon before the wording, wording centered in the box, content centered on the page */
 .contacts li{display:grid;grid-template-columns:76px minmax(0,1fr) 76px;gap:0;align-items:center;text-align:center;padding:18px 13%}.contacts img{width:76px}
 .solo .hero{display:grid;align-content:center}.solo .hero .wrap{padding:64px 0}
@@ -171,3 +170,5 @@ footer.foot{padding:46px 0 44px;font-size:16px;line-height:1.6}.cols img{margin-
 .faq .wrap{display:block!important;padding:64px 0 76px}.faq h1,.faq .lead{text-align:center}.faq .lead{margin:0 auto 34px}.faq .lead a{color:var(--ink);font-weight:600}
 .qs{max-width:900px;margin:0 auto;background:#fff;border:1px solid var(--line);border-radius:28px;padding:14px 40px;box-shadow:0 34px 50px -38px #d07a1c90}.qs details:last-child{border-bottom:0}.qs summary{align-items:center}.qs summary::after{color:var(--btn)}
 @media(max-width:600px){.faq .wrap{padding:44px 0 52px}.qs{padding:8px 22px;border-radius:22px}}
+.people{display:block;width:min(100%,380px);height:auto;margin:0 auto 18px;filter:drop-shadow(0 12px 12px #b0682333)}.solo .hero h1{font-size:clamp(28px,3.35vw,48px);margin-bottom:28px}.solo .form>.btn{margin-top:22px}
+@media(max-width:600px){.people{width:300px}}
