@@ -115,3 +115,4 @@ address{font-style:normal;line-height:1.65}.cols address a{display:inline;paddin
 /* Footer: three even columns */
 footer.foot{padding:56px 0}.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px}.cols h2{font-size:18px;font-weight:700}
 @media(max-width:700px){.cols{grid-template-columns:1fr 1fr}.cols>div:first-child{grid-column:1/-1}}
+.cols>div+div{width:fit-content;text-align:center}
