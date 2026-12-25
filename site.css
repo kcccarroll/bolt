@@ -167,3 +167,7 @@ footer.foot{padding:46px 0 44px;font-size:16px;line-height:1.6}.cols img{margin-
 @media(min-width:901px){.solo .hero .wrap{align-items:stretch!important}.solo .hero .wrap>div{display:flex;flex-direction:column}.solo .contacts{flex:1;grid-auto-rows:1fr}}
 @media(max-width:1100px){.contacts li{padding:18px 5%}}
 @media(max-width:600px){.contacts li{grid-template-columns:54px minmax(0,1fr);padding:16px}.contacts img{width:54px}.solo .hero .wrap{padding:44px 0}}
+/* FAQ's page */
+.faq .wrap{display:block!important;padding:64px 0 76px}.faq h1,.faq .lead{text-align:center}.faq .lead{margin:0 auto 34px}.faq .lead a{color:var(--ink);font-weight:600}
+.qs{max-width:900px;margin:0 auto;background:#fff;border:1px solid var(--line);border-radius:28px;padding:14px 40px;box-shadow:0 34px 50px -38px #d07a1c90}.qs details:last-child{border-bottom:0}.qs summary{align-items:center}.qs summary::after{color:var(--btn)}
+@media(max-width:600px){.faq .wrap{padding:44px 0 52px}.qs{padding:8px 22px;border-radius:22px}}
