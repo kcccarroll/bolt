@@ -161,4 +161,9 @@ footer.foot{padding:46px 0 44px;font-size:16px;line-height:1.6}.cols img{margin-
 .solo{min-height:100vh;display:flex;flex-direction:column}.solo main{flex:1;display:flex}.solo .hero{flex:1;min-width:0}.solo h1,.solo .lead,.solo .form>h2{text-align:center}.solo .hero .lead{margin-left:auto;margin-right:auto}
 .solo .form>.btn{display:flex;width:max-content;margin-left:auto;margin-right:auto}.solo #sent{text-align:center}
 .solo .form .note{text-align:center;text-wrap:balance}.solo .form .note a{color:var(--ink);font-weight:600}
-.contacts li{flex-direction:column;gap:6px;text-align:center;padding:12px 20px 14px}.contacts img{width:62px}
+/* Icon before the wording, wording centered in the box, content centered on the page */
+.contacts li{display:grid;grid-template-columns:76px minmax(0,1fr) 76px;gap:0;align-items:center;text-align:center;padding:18px 13%}.contacts img{width:76px}
+.solo .hero{display:grid;align-content:center}.solo .hero .wrap{padding:64px 0}
+@media(min-width:901px){.solo .hero .wrap{align-items:stretch!important}.solo .hero .wrap>div{display:flex;flex-direction:column}.solo .contacts{flex:1;grid-auto-rows:1fr}}
+@media(max-width:1100px){.contacts li{padding:18px 5%}}
+@media(max-width:600px){.contacts li{grid-template-columns:54px minmax(0,1fr);padding:16px}.contacts img{width:54px}.solo .hero .wrap{padding:44px 0}}
