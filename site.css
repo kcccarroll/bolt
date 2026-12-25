@@ -136,8 +136,6 @@ footer.foot{padding:46px 0 44px;font-size:16px;line-height:1.6}.cols img{margin-
 @media(max-width:1340px){.duo .deal>.tile.b{left:-14px}}
 @media(max-width:980px){.duo{grid-template-columns:minmax(0,1fr)}.duo .deal>.tile.b{display:none}}
 @media(max-width:700px){.clear h2{font-size:6vw;margin-bottom:48px}.half{display:block}}
-/* Header: tabs grouped in the middle, login on the right */
-@media(min-width:1241px){.head nav a:not(.btn)+a:not(.btn){margin-left:76px}.head nav a:first-child,.head nav .btn{margin-left:auto}}
 /* Contact page */
 .reach .wrap{align-items:start!important}.reach .form{padding:36px}.reach .form h2{font-size:28px;margin-bottom:22px}.reach .note{margin:14px 0 20px}.reach textarea{resize:vertical;min-height:130px}
 .contacts{list-style:none;margin:0;padding:0;display:grid;gap:16px}.contacts li{display:flex;align-items:center;gap:20px;font-size:18px;color:var(--text);line-height:1.5;background:#fff;border:1px solid var(--line);border-radius:22px;padding:18px 24px;box-shadow:0 24px 36px -30px #d07a1c80}.contacts img{width:68px;flex:none}.contacts h2{font-size:21px;margin-bottom:3px}.contacts a{color:var(--ink);font-weight:600;overflow-wrap:anywhere}
