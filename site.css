@@ -132,3 +132,5 @@ footer.foot{padding:46px 0 44px;font-size:16px;line-height:1.6}.cols img{margin-
 .clear h2{font-size:min(3vw,43px);margin:0}.half{display:block;white-space:nowrap}
 @media(min-width:981px){.clear .two{grid-template-columns:1.1fr 1fr;gap:56px}}
 @media(max-width:980px){.clear h2{font-size:min(6vw,40px)}}
+/* Header: tabs grouped in the middle, login on the right */
+@media(min-width:1241px){.head nav a:not(.btn)+a:not(.btn){margin-left:76px}.head nav a:first-child,.head nav .btn{margin-left:auto}}
